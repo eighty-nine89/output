@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<panorama appversion="7.1.8" apprev="20986" hassounds="0" id="node1">
+  <input height="2048" width="2048" leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingroll="0" overlap="1" levelingpitch="0" levelbias="0.400">
+    <level height="2048" preload="0" predecode="0" width="2048"/>
+    <level height="1024" preload="0" predecode="0" width="1024"/>
+    <level height="512" preload="0" predecode="0" width="512"/>
+    <level height="256" preload="1" predecode="1" width="256"/>
+    <preview color="0x808080" strip="1"/>
+  </input>
+  <view fovmode="2" pannorth="0">
+    <start tilt="0" pan="0" fov="100" projection="4"/>
+    <flyin tilt="-90" pan="0" fov="170" projection="9"/>
+    <min tilt="-90" fovpixel="2" pan="0"/>
+    <max tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330" pan="360" fov="140"/>
+  </view>
+  <userdata customnodeid="" nodeid="node1" author="" latitude="" tags="Edited" description="" heading="0" source="" copyright="" title="" datetime="" info="" longitude="" comment=""/>
+  <hotspots smoothmovement="0" height="20" width="180" wordwrap="1">
+    <label height="20" bordercolor="0x000000" textalpha="1" width="180" borderalpha="1" textcolor="0x000000" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" background="1" backgroundalpha="1"/>
+    <polystyle handcursor="1" bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+  </hotspots>
+  <media/>
+  <transition zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" blendtime="1" zoomin="0" zoomafteroutfov="40" zoomout="0" type="crossdissolve" enabled="1" zoomfov="40" zoomafterinfov="140" softedge="0" delay="none"/>
+  <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+  <control invertcontrol="1" speedwheel="1" lockedkeyboardzoom="0" contextfullscreen="1" contextprojections="0" hideabout="0" simulatemass="1" invertwheel="0" dblclickfullscreen="0" sensitivity="8" zoomcentercursor="1" lockedmouse="0" rubberband="0" lockedwheel="0" lockedkeyboard="0" contextvr="1"/>
+  <projectuserdata comment="" author="" title="" copyright="" tags="" description=""/>
+</panorama>
